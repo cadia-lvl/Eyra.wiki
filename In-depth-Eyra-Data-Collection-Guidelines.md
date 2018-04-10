@@ -1,8 +1,8 @@
-# Server:
+## Server:
 Make an sql list of prompts
 Add it to the Eyra software
-# Download and install Eyra on the phones and the server.
-# Get consent from the users or their parents with the proper written/digital forms.
+## Download and install Eyra on the phones and the server.
+## Get consent from the users or their parents with the proper written/digital forms.
 
 ## User Installation of app:
 
