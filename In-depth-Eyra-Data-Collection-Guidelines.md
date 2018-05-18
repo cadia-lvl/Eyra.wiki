@@ -15,6 +15,8 @@ During collection, administrators could act as evaluators to say if the audio is
 ### Quality checking:
 A week after the data collection has started (~500 hrs), run marosijo with kaldi. Then use the app with quality assurance, too.
 
+During and after the collection, people evaluate the quality of the recordings using the Evaluate tab in the menu.
+
 ## Data sanitization & open sourcing:
 Sanitize the data of any identifying personal details.
 Open source the data on OpenSLR.org or malfong.is
