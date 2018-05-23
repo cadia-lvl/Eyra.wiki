@@ -7,8 +7,12 @@ Add it to the Eyra software in Backend/db/ and in erase_and_rewind.sql
 ## User Installation of app:
 
 ## Data collection:
-Label the phones with stickers (e.g. A1, A2, etc) until the devices themselves can be registered and properly tracked within Eyra (even by the field administrators)
-During collection, administrators could act as evaluators to say if the audio is good or not.
+1. Label the phones with stickers (e.g. A1, A2, etc) until the devices themselves can be registered and properly tracked within Eyra by the field administrators
+2. Before recording, users should read the [Docs/UserGuideInstructions.pdf](https://github.com/cadia-lvl/Eyra/tree/master/Docs/UserGuideInstructions.pdf)
+2. While recording users should follow the instructions in [DataUploadingInstructions.pdf](https://github.com/cadia-lvl/Eyra/tree/master/Docs/DataUploadingInstructions.pdf)
+3. After each collection on the same phone, administrators make sure any audio is synced to the database. Also, they verify that there are at least 1000 prompts loaded on the phone. If not, then they go to the admin panel and select **Get tokens(dev)**
+
+During a collection, administrators could act as evaluators to say if the audio is good or if there need to be changes to the collecting procedure.
 ### Consent: 
 * Adults can consent in app if the Consent is set to true.
 * Children will need a slightly different procedure
