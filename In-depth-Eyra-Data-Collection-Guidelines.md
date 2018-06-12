@@ -15,6 +15,10 @@ Now the tokens should be in the database and fetched into the Eyra app.
 ## Download and install Eyra on the phones and the server.
 ## Get consent from the users or their parents with the proper written/digital forms.
 
+* Must insert the agreement to the database in the recording_agreement table
+* When adding the agreement to the app, in Frontend/da-webapp/src/view/recording-agreement.html, the agreement-id must be changed to reflect the number in the database.
+
+
 ## User Installation of app:
 
 ## Data collection:
