@@ -1,5 +1,5 @@
 ## Server:
-Make an sql list of prompts in the chosen language. It would be best if these words cover as many of the sounds in the language as possible.
+Make an sql list of prompts in the chosen language. It would be best if these words cover as many of the sounds in the language as possible. It would also be wise to include the organization's name and names of the people working on this collection in the prompt list. This ensures the speech recognizer will be able to pronounce those entities correctly.
 When collecting audio recordings from users, it is important to give them a prompt to read.
 
 The following scripts help turn regular text into tokens which can be inserted into the database and used in the Eyra app.
