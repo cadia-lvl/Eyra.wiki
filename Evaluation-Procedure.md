@@ -1,4 +1,4 @@
-1. Navigate to the evaluation page from the menu in Eyra. (If in browser then accept the security exception if there are no ssl certificates.)
+1. Navigate to the evaluation page from the menu in the Eyra server you set up. (If in browser then accept the security exception if there are no ssl certificates.)
 2. Login with any username.
 3. Choose set High or Medium (the sets created by the QC unit).
 4. It is recommended to select the autoplay box.
