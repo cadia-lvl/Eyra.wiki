@@ -39,6 +39,10 @@ There need to be different sets for test sets and training sets since they're ev
 
 ## Data sanitization & open sourcing:
 Sanitize the data of any identifying personal details.
+
+The following scripts help turn regular text into tokens which can be inserted into the database and used in the Eyra app.
+
+[removePersonalInformation.py](https://github.com/Eyra-is/Eyra/blob/master/Backend/scripts/removePersonalInformation.py)
 Open source the data on OpenSLR.org or malfong.is
 
 
