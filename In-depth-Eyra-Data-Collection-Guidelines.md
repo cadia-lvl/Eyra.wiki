@@ -38,7 +38,10 @@ During and after the collection, people evaluate the quality of the recordings u
 There need to be different sets for test sets and training sets since they're evaluated differently. However, this all assumes that the data collection is for a machine learning ASR.
 
 ## Data sanitization & open sourcing:
-Sanitize the data of any identifying personal details. [removePersonalInformation.py](https://github.com/Eyra-is/Eyra/blob/master/Backend/scripts/removePersonalInformation.py) can do the majority of the sanitization.
+Sanitize the data of any identifying personal details.
+
+1. run [backup_db_and_recs](https://github.com/Eyra-is/Eyra/blob/master/Backend/scripts/backup_db_and_recs.sh)
+2. [removePersonalInformation](https://github.com/Eyra-is/Eyra/blob/master/Backend/scripts/removePersonalInformation.py) can do the majority of the sanitization.
 
 Open source the data on OpenSLR.org or malfong.is
 
