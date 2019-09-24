@@ -43,6 +43,6 @@ Sanitize the data of any identifying personal details.
 1. run [backup_db_and_recs](https://github.com/Eyra-is/Eyra/blob/master/Backend/scripts/backup_db_and_recs.sh)
 2. [removePersonalInformation](https://github.com/Eyra-is/Eyra/blob/master/Backend/scripts/removePersonalInformation.py) can do the majority of the sanitization.
 
-Open source the data on OpenSLR.org or malfong.is
+Open source the data on OpenSLR.org and malfong.is
 
 
