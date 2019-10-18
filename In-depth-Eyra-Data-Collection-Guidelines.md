@@ -43,6 +43,8 @@ Sanitize the data of any identifying personal details.
 1. run [backup_db_and_recs](https://github.com/Eyra-is/Eyra/blob/master/Backend/scripts/backup_db_and_recs.sh)
 2. [removePersonalInformation](https://github.com/Eyra-is/Eyra/blob/master/Backend/scripts/removePersonalInformation.py) can do the majority of the sanitization.
 
-Open source the data on OpenSLR.org and malfong.is
+If you want this data to be usable for ASR and TTS, then create a tsv file with the fileid, speakerId, and the prompt. [eyraDataToTsv.py](https://github.com/cadia-lvl/Eyra/blob/master/Backend/scripts/eyraDataToTsv.py) will do that and more.
+
+Open source the data on OpenSLR.org and malfong.is. Consider distributing it on other platforms, too.
 
 
